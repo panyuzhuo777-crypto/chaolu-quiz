@@ -1,0 +1,208 @@
+{
+  "quizTitle": "《朝露辭》角色心測",
+  "subtitle": "聚散電台｜情緒頻率接入中\n今夜，請調頻至你的命定角色。",
+  "brandText": {
+    "title": "好劇好散推理館",
+    "english": "The Truth Frequency",
+    "slogan": "—— 今夜，真相屬於你。 ——"
+  },
+  "roles": [
+    {
+      "id": "situmo",
+      "roleName": "司徒墨",
+      "gender": "female",
+      "coverImage": "assets/司徒墨.JPG",
+      "resultText": "你接收到的是「司徒墨」的頻率。\n你看似張揚明亮，其實心裡一直藏著不肯輕易示人的柔軟與責任。\n你習慣用爽朗與無畏面對世界，卻總在真正重要的人事面前，露出最堅定的那一面。\n若故事重新開始，你也許仍會走向同一場朝露，成為風裡最不願退後的光。"
+    },
+    {
+      "id": "yueyuan",
+      "roleName": "月鸢",
+      "gender": "female",
+      "coverImage": "assets/月鸢.JPG",
+      "resultText": "你接收到的是「月鸢」的頻率。\n你看似清冷內斂，其實內心一旦認定了某件事，便不會輕易動搖。\n你習慣用沉默與理智面對世界，卻總在信念與情感交錯之時，露出真正柔軟也真正堅定的自己。\n若故事重新開始，你也許仍會走向同一場朝露，守住心中那道不肯熄滅的月光。"
+    },
+    {
+      "id": "weilianxi",
+      "roleName": "魏怜溪",
+      "gender": "female",
+      "coverImage": "assets/魏怜溪.JPG",
+      "resultText": "你接收到的是「魏怜溪」的頻率。\n你看似開朗溫暖，其實內心比任何人都更懂得承受與堅強。\n你習慣用笑意與善意面對世界，卻總在他人需要你時，露出最明亮也最勇敢的自己。\n若故事重新開始，你也許仍會走向同一場朝露，用你的溫柔照亮長夜。"
+    },
+    {
+      "id": "weichangfeng",
+      "roleName": "魏长风",
+      "gender": "male",
+      "coverImage": "assets/魏长风.JPG",
+      "resultText": "你接收到的是「魏长风」的頻率。\n你看似瀟灑熱烈，其實心中藏著極深的責任與牽掛。\n你習慣用不拘小節面對世界，卻總在真正需要抉擇的時候，露出比風更堅定的自己。\n若故事重新開始，你也許仍會走向同一場朝露，成為那陣穿過長夜的風。"
+    },
+    {
+      "id": "wenboqiu",
+      "roleName": "文泊秋",
+      "gender": "male",
+      "coverImage": "assets/文泊秋.JPG",
+      "resultText": "你接收到的是「文泊秋」的頻率。\n你看似冷靜克制，其實內心有著極深的情感與不輕易出口的在意。\n你習慣用理智與沉默面對世界，卻總在最想守護的人事面前，露出真正溫柔也真正堅定的自己。\n若故事重新開始，你也許仍會走向同一場朝露，做那個把千言萬語藏進秋色裡的人。"
+    },
+    {
+      "id": "xuyan",
+      "roleName": "许彦",
+      "gender": "male",
+      "coverImage": "assets/许彦.JPG",
+      "resultText": "你接收到的是「许彦」的頻率。\n你看似心志堅定，認定方向後便不願輕易回頭，其實內心有著很深的執著與溫柔。\n你習慣用謀略與判斷面對世界，卻總在情感真正靠近時，露出不願退讓的自己。\n若故事重新開始，你也許仍會走向同一場朝露，把未說出口的心意留在風裡。"
+    }
+  ],
+  "questions": {
+    "female": [
+      {
+        "id": "f1",
+        "question": "愛情來了，你希望對方是：",
+        "options": [
+          { "text": "雙強愛情，彼此扶持", "score": { "situmo": 20, "yueyuan": -10, "weilianxi": 10 } },
+          { "text": "矢志不渝地相信著你", "score": { "yueyuan": 50, "situmo": -20, "weilianxi": -10 } },
+          { "text": "愛情雖好，責任更重要", "score": { "yueyuan": -40, "situmo": -20, "weilianxi": 20 } }
+        ]
+      },
+      {
+        "id": "f2",
+        "question": "你喜歡的理想型是：",
+        "options": [
+          { "text": "瀟灑衝動卻又知分寸", "score": { "situmo": 30, "yueyuan": 10, "weilianxi": -20 } },
+          { "text": "含蓄嘴笨，但內心愛慘了", "score": { "weilianxi": 20, "situmo": -20, "yueyuan": 10 } },
+          { "text": "滿心滿眼都是你", "score": { "yueyuan": 40, "situmo": -10, "weilianxi": -20 } }
+        ]
+      },
+      {
+        "id": "f3",
+        "question": "在家國的面前你覺得：",
+        "options": [
+          { "text": "我必能帶領家國走向繁榮昌盛！", "score": { "yueyuan": 50, "situmo": 30, "weilianxi": -20 } },
+          { "text": "我只在乎眼前人！", "score": { "weilianxi": 30, "yueyuan": -20, "situmo": 20 } },
+          { "text": "我願親自上場殺敵！", "score": { "situmo": 50, "yueyuan": 10, "weilianxi": -40 } }
+        ]
+      },
+      {
+        "id": "f4",
+        "question": "以下幾條線，你最吃什麼線？",
+        "options": [
+          { "text": "寵我的兄長", "score": { "situmo": 80, "yueyuan": 10, "weilianxi": 20 } },
+          { "text": "愛護我的百姓", "score": { "yueyuan": 80, "situmo": 30, "weilianxi": 70 } },
+          { "text": "冥冥中的宿命", "score": { "weilianxi": 80, "yueyuan": -30, "situmo": -20 } },
+          { "text": "母親、外公、外婆", "score": { "weilianxi": 80, "yueyuan": -30, "situmo": -40 } }
+        ]
+      },
+      {
+        "id": "f5",
+        "question": "你更喜歡扮演哪種性格：",
+        "options": [
+          { "text": "安靜乖巧、心思細膩", "score": { "yueyuan": 40, "weilianxi": 10, "situmo": -30 } },
+          { "text": "活潑張揚、隨心所欲", "score": { "situmo": 40, "yueyuan": -20, "weilianxi": 20 } }
+        ]
+      },
+      {
+        "id": "f6",
+        "question": "以下哪個雷點是你最雷的：",
+        "options": [
+          { "text": "寵你的哥哥", "score": { "situmo": -80 } },
+          { "text": "為家國做對不起別人的事", "score": { "yueyuan": -80 } },
+          { "text": "為對你好的人付出", "score": { "weilianxi": -80 } },
+          { "text": "以上的都不雷", "score": {} }
+        ]
+      },
+      {
+        "id": "f7",
+        "question": "你能上台互動嗎？",
+        "options": [
+          { "text": "小互動的話沒問題", "score": {} },
+          { "text": "完全不行，絕對不行", "score": { "weilianxi": -20, "yueyuan": -70, "situmo": 30 } }
+        ]
+      },
+      {
+        "id": "f8",
+        "question": "以下哪條線是你的玩本首選：",
+        "options": [
+          { "text": "為家國背負抗壓線", "score": { "yueyuan": 60 } },
+          { "text": "母親這邊的親情線", "score": { "weilianxi": 60 } },
+          { "text": "哥哥寵溺線", "score": { "situmo": 60 } },
+          { "text": "被付出的愛情線", "score": { "yueyuan": 60, "weilianxi": -40, "situmo": -30 } },
+          { "text": "所有人都愧對你的委屈線", "score": { "weilianxi": 60, "yueyuan": -40, "situmo": -30 } }
+        ]
+      }
+    ],
+    "male": [
+      {
+        "id": "m1",
+        "question": "愛情來了，你希望對方是：",
+        "options": [
+          { "text": "雙強愛情，彼此扶持", "score": { "weichangfeng": 20, "wenboqiu": -10, "xuyan": 10 } },
+          { "text": "矢志不渝地相信著你", "score": { "wenboqiu": 50, "weichangfeng": 20, "xuyan": 10 } },
+          { "text": "愛情雖好，責任更重要", "score": { "wenboqiu": 40, "xuyan": 30, "weichangfeng": 10 } }
+        ]
+      },
+      {
+        "id": "m2",
+        "question": "你喜歡的理想型是：",
+        "options": [
+          { "text": "溫和善良的小太陽", "score": { "xuyan": 20, "wenboqiu": 20, "weichangfeng": -20 } },
+          { "text": "張揚熱烈英姿颯爽", "score": { "weichangfeng": 20, "xuyan": -20, "wenboqiu": -30 } },
+          { "text": "滿心滿眼都是你", "score": { "wenboqiu": 40, "weichangfeng": 20, "xuyan": -20 } }
+        ]
+      },
+      {
+        "id": "m3",
+        "question": "在家國的面前你覺得：",
+        "options": [
+          { "text": "我會成為那個帶領者，帶著我的國走向繁榮！", "score": { "weichangfeng": 50, "xuyan": 10, "wenboqiu": 40 } },
+          { "text": "為了我的國，我做什麼都值得", "score": { "wenboqiu": 50, "xuyan": 50 } },
+          { "text": "我願成為最強輔助", "score": { "xuyan": 80 } }
+        ]
+      },
+      {
+        "id": "m4",
+        "question": "家國事業人人都有，除此之外你更吃什麼線？",
+        "options": [
+          { "text": "愛情線", "score": { "wenboqiu": 80, "weichangfeng": 20, "xuyan": 20 } },
+          { "text": "愧疚線", "score": { "wenboqiu": 50, "xuyan": 30, "weichangfeng": 10 } },
+          { "text": "爺爺線", "score": { "xuyan": 60, "wenboqiu": 30, "weichangfeng": -50 } },
+          { "text": "父親線", "score": { "weichangfeng": 80, "xuyan": -50, "wenboqiu": -40 } },
+          { "text": "委屈線", "score": { "xuyan": 80, "wenboqiu": 30, "weichangfeng": -40 } }
+        ]
+      },
+      {
+        "id": "m5",
+        "question": "你更喜歡扮演哪種性格：",
+        "options": [
+          { "text": "心思細膩有城府", "score": { "wenboqiu": 20, "xuyan": 50, "weichangfeng": -30 } },
+          { "text": "活潑張揚、隨心所欲", "score": { "xuyan": -40 } }
+        ]
+      },
+      {
+        "id": "m6",
+        "question": "以下哪個雷點是你最雷的：",
+        "options": [
+          { "text": "父親線", "score": { "weichangfeng": -60 } },
+          { "text": "為家國做對不起別人的事", "score": { "wenboqiu": -80 } },
+          { "text": "為事業付出", "score": { "xuyan": -80 } },
+          { "text": "以上的都不雷", "score": {} }
+        ]
+      },
+      {
+        "id": "m7",
+        "question": "你能上台互動嗎？",
+        "options": [
+          { "text": "沒問題", "score": { "xuyan": 60 } },
+          { "text": "完全不行，絕對不行", "score": { "xuyan": -60 } }
+        ]
+      },
+      {
+        "id": "m8",
+        "question": "除家國事業外，以下哪條線是你的玩本首選：",
+        "options": [
+          { "text": "愛情裡愧對她", "score": { "wenboqiu": 60 } },
+          { "text": "爺爺線", "score": { "xuyan": 60 } },
+          { "text": "父親線", "score": { "weichangfeng": 60 } },
+          { "text": "被付出的友情線", "score": { "weichangfeng": 40, "xuyan": -40, "wenboqiu": -30 } }
+        ]
+      }
+    ]
+  },
+  "music": "assets/焦小飞 - 焦小飞-碧苍战歌(纯音立体版)（焦小飞 remix）.mp3"
+}

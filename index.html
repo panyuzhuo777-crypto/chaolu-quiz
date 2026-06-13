@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>《朝露辭》角色心測</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Background Elements -->
+    <div class="bg-noise"></div>
+    <div class="scan-line"></div>
+    <div class="bg-overlay"></div>
+
+    <!-- Music Player -->
+    <audio id="bg-music" loop>
+        <source src="assets/焦小飞 - 焦小飞-碧苍战歌(纯音立体版)（焦小飞 remix）.mp3" type="audio/mpeg">
+    </audio>
+
+    <!-- UI Controls -->
+    <button id="music-toggle" class="btn-music">
+        <span class="music-status">ON AIR｜音樂開啟</span>
+        <div class="sound-wave" id="sound-wave">
+            <span class="bar"></span><span class="bar"></span><span class="bar"></span><span class="bar"></span>
+        </div>
+    </button>
+
+    <!-- Main Container -->
+    <div id="app-container">
+        
+        <!-- Screen 1: Loading -->
+        <section id="screen-loading" class="screen active">
+            <div class="content-center">
+                <div class="loading-spinner"></div>
+                <h2 class="title-text glitched">聚散電台正在搜尋《朝露辭》頻率……</h2>
+                <p class="subtitle-text blink">SIGNAL CONNECTING…</p>
+            </div>
+        </section>
+
+        <!-- Screen 2: Home -->
+        <section id="screen-home" class="screen hidden">
+            <div class="home-bg"></div>
+            <div class="content-center">
+                <div class="on-air-badge">ON AIR</div>
+                <div class="cover-frame" style="background-image: url('assets/朝露辭_封面.JPG');">
+                    <div class="cover-blur-bg"></div>
+                    <img src="assets/朝露辭_封面.JPG" alt="《朝露辭》劇本封面">
+                </div>
+                <h1 class="main-title">《朝露辭》角色心測</h1>
+                <p class="sub-title">聚散電台｜情緒頻率接入中</p>
+                <p class="desc-text">今夜，請調頻至你的命定角色。</p>
+                <button id="btn-start" class="btn-primary">開始心測</button>
+            </div>
+        </section>
+
+        <!-- Screen 3: Gender Selection -->
+        <section id="screen-gender" class="screen hidden">
+            <div class="content-center">
+                <h2 class="section-title">請選擇你的情緒頻道</h2>
+                <div class="gender-options">
+                    <button class="btn-gender" data-gender="male">
+                        <span class="gender-icon">♂</span>
+                        男生角色
+                    </button>
+                    <button class="btn-gender" data-gender="female">
+                        <span class="gender-icon">♀</span>
+                        女生角色
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Screen 4: Quiz -->
+        <section id="screen-quiz" class="screen hidden">
+            <div class="quiz-header">
+                <span class="signal-text" id="signal-text">SIGNAL 01</span>
+                <div class="progress-bar-container">
+                    <div class="progress-bar" id="progress-bar"></div>
+                </div>
+                <span class="progress-text" id="progress-text">1 / 8</span>
+            </div>
+            
+            <div class="quiz-content">
+                <h2 class="question-text" id="question-text">題目文字載入中...</h2>
+                <p class="hint-text">你的回答將改變接收到的角色頻率</p>
+                <div class="options-container" id="options-container">
+                    <!-- Options will be injected here -->
+                </div>
+            </div>
+            
+            <div class="quiz-footer">
+                <button id="btn-prev" class="btn-text">&lt; 返回上一題</button>
+                <span class="scanning-text">頻率掃描中...</span>
+            </div>
+        </section>
+
+        <!-- Screen 5: Result -->
+        <section id="screen-result" class="screen hidden">
+            <div class="result-header">
+                <div class="result-badge">SIGNAL LOCKED</div>
+                <h2 class="result-status">頻率匹配完成</h2>
+                <p class="result-status-sub">你的情緒頻率已接入《朝露辭》</p>
+            </div>
+
+            <div class="result-card" id="result-card">
+                <div class="character-image-container">
+                    <div class="cover-blur-bg" id="result-blur-bg"></div>
+                    <img id="character-img" src="" alt="Character">
+                    <div class="match-percentage-badge">
+                        匹配度 <span id="match-percentage">0</span>%
+                    </div>
+                </div>
+                <h1 class="character-name">你的角色訊號為｜<span id="character-name-text">角色名</span></h1>
+                
+                <div class="character-analysis">
+                    <p id="character-desc">角色分析文字載入中...</p>
+                </div>
+                
+                <div class="other-matches">
+                    <h3>同頻率共振排行</h3>
+                    <div class="ranking-list" id="ranking-list">
+                        <!-- Rankings injected here -->
+                    </div>
+                </div>
+            </div>
+
+            <div class="result-actions">
+                <p class="share-hint">長按截圖分享至 IG 限動，或直接複製文字</p>
+                <div class="action-buttons-row">
+                    <button id="btn-restart" class="btn-outline">重新測驗</button>
+                    <button id="btn-copy-result" class="btn-primary">一鍵複製文字結果</button>
+                </div>
+            </div>
+        </section>
+
+    </div>
+
+    <!-- Fixed Footer -->
+    <footer class="brand-footer">
+        <div class="footer-title">好劇好散推理館</div>
+        <div class="footer-eng">The Truth Frequency</div>
+        <div class="footer-slogan">—— 今夜，真相屬於你。 ——</div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
